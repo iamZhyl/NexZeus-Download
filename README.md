@@ -27,6 +27,6 @@ NexZeus then downloads its bigger parts by itself while you work: the AI on your
 SHA-256 of the setup: `2ef7f600ce9dd15bdcec30a12505400e95103557e3f59e793145b85f388fcd3c`
 
 ## Remove
-Open **Installed apps** in Windows, then **NexZeus**, then **Uninstall**. Your office stays on the PC.
+Open **Installed apps** in Windows, then **NexZeus**, then **Uninstall**. It asks whether to keep your office, and keeps it unless you say no twice.
 
 The programs of others that come with NexZeus, or that it downloads, are named in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
